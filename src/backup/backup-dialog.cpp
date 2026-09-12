@@ -104,6 +104,7 @@ void BackupDialog::buildUI()
     connect(m_langCombo, QOverload<int>::of(&QComboBox::currentIndexChanged),
             this, &BackupDialog::onLanguageChanged);
 
+    buildProBox();
     buildSupportBox();
     buildTabs();
 }
@@ -136,6 +137,39 @@ void BackupDialog::retranslateSupportBox()
         "<a href=\"https://ceneka.net/miguelangelcsgo\">" + T(S::DonateWord) + "</a>"
         "&nbsp;&nbsp;•&nbsp;&nbsp;"
         "<a href=\"https://streamlabs.com/miguelangelcsgo/tip\">Streamlabs (tip)</a>");
+}
+
+// Referencia a EasyBackupandDelay Pro, la version de pago. Va arriba del panel de
+// apoyo, en el layout principal, para que se vea desde cualquier solapa: el motivo
+// de compra (el delay que se cae de fps con la CPU cargada) aparece mientras se
+// esta usando el delay, no en una pantalla aparte.
+//
+// Solo el argumento y el link. El precio y las condiciones viven en la pagina: un
+// precio metido en la DLL queda viejo el dia que cambia y no se puede corregir.
+void BackupDialog::buildProBox()
+{
+    m_proBox = new QGroupBox(this);
+    auto* l = new QVBoxLayout(m_proBox);
+    l->setContentsMargins(8, 4, 8, 6);
+
+    m_proLabel = new QLabel(this);
+    m_proLabel->setWordWrap(true);
+    m_proLabel->setTextFormat(Qt::RichText);
+    m_proLabel->setOpenExternalLinks(true);
+    l->addWidget(m_proLabel);
+
+    m_mainLayout->addWidget(m_proBox);
+    retranslateProBox();
+}
+
+void BackupDialog::retranslateProBox()
+{
+    if (!m_proBox) return;
+    m_proBox->setTitle(T(S::ProTitle));
+    m_proLabel->setText(
+        T(S::ProIntro) + "<br>\U0001f449 "
+        "<a href=\"https://mavsoft.com.ar/easybackupanddelay-pro/?ref=plugin\"><b>"
+        + T(S::ProWord) + "</b></a>");
 }
 
 void BackupDialog::buildTabs()
@@ -180,6 +214,7 @@ void BackupDialog::onLanguageChanged(int index)
     }
 
     retranslateSupportBox();
+    retranslateProBox();
 
     m_settingsTab = nullptr;
     m_backupTab = nullptr;

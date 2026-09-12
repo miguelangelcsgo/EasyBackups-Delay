@@ -25,6 +25,10 @@ enum class S {
     // Backup tab
     BackupStatus, StartBackup,
     DonateTitle, DonateIntro, DonateWord,
+
+    // Referencia a EasyBackupandDelay Pro (link a la pagina)
+    ProTitle, ProIntro, ProWord,
+
     FollowTitle, FollowIntro,
 
     // Delay switch dock (main window)
@@ -106,6 +110,10 @@ static const TrRow kStrings[] = {
 /* DonateTitle          */ {"\U0001f49b Support the project","\U0001f49b Apoyá el proyecto","\U0001f49b Soutenez le projet","\U0001f49b 支持这个项目","\U0001f49b プロジェクトを応援"},
 /* DonateIntro          */ {"Is <b>EasyBackupandDelay</b> useful to you? I build it in my free time and <b>I'm currently out of work</b>, so every donation helps a lot to keep it alive and improving. Thank you from the heart! ❤️","¿Te sirve <b>EasyBackupandDelay</b>? Lo desarrollo en mi tiempo libre y <b>ahora mismo estoy sin trabajo</b>, así que cada donación ayuda muchísimo a mantenerlo y seguir mejorándolo. ¡Gracias de corazón! ❤️","<b>EasyBackupandDelay</b> vous est utile ? Je le développe sur mon temps libre et <b>je suis actuellement sans emploi</b>, chaque don aide énormément à le maintenir et à l’améliorer. Merci du fond du cœur ! ❤️","<b>EasyBackupandDelay</b> 对你有帮助吗？我利用业余时间开发它，而且<b>目前没有工作</b>，每一笔捐赠都能帮助它持续维护和改进。衷心感谢！❤️","<b>EasyBackupandDelay</b> は役に立っていますか？余暇に開発しており、<b>今は仕事がない状態</b>なので、ご寄付は継続と改善の大きな支えになります。心から感謝します！❤️"},
 /* DonateWord           */ {"Donate","Donar","Faire un don","捐赠","寄付する"},
+
+/* ProTitle             */ {"\U0001f680 EasyBackupandDelay Pro","\U0001f680 EasyBackupandDelay Pro","\U0001f680 EasyBackupandDelay Pro","\U0001f680 EasyBackupandDelay Pro","\U0001f680 EasyBackupandDelay Pro"},
+/* ProIntro             */ {"Does your delayed video drop frames when the CPU is busy? <b>Pro</b> holds a steady <b>60 fps</b>: colour conversion on the GPU, parallel decoding and an optional <b>hardware H.264</b> engine that leaves OBS at 3 % CPU. Same interface, installs over this version.","¿El video demorado se te cae de fps cuando la CPU está cargada? La <b>Pro</b> sostiene <b>60 fps parejos</b>: conversión de color en la GPU, descompresión en paralelo y un motor opcional de <b>H.264 por placa de video</b> que deja OBS en 3 % de CPU. Misma interfaz, se instala encima de esta versión.","Votre vidéo différée perd des images quand le CPU est chargé ? La <b>Pro</b> tient <b>60 fps stables</b> : conversion des couleurs sur le GPU, décompression en parallèle et un moteur <b>H.264 matériel</b> en option qui laisse OBS à 3 % de CPU. Même interface, s’installe par-dessus.","CPU 繁忙时延迟画面掉帧？<b>Pro</b> 版可稳定 <b>60 fps</b>：GPU 色彩转换、并行解码，以及可选的<b>硬件 H.264</b> 引擎，让 OBS 只占 3% CPU。界面相同，可直接覆盖安装。","CPU が忙しいと遅延映像のfpsが落ちますか？<b>Pro</b> なら <b>60 fps</b> を維持します。GPUでの色変換、並列デコード、OBSのCPU使用率を3%に抑える<b>ハードウェアH.264</b>エンジン（任意）。同じUIで、このバージョンに上書きインストールできます。"},
+/* ProWord              */ {"See Pro and buy","Ver la Pro y comprarla","Voir la Pro et l’acheter","查看并购买 Pro","Pro を見る・購入"},
 /* FollowTitle          */ {"\U0001f4e3 Follow me on social media","\U0001f4e3 Seguime en mis redes","\U0001f4e3 Suivez-moi sur les réseaux","\U0001f4e3 关注我的社交媒体","\U0001f4e3 SNSでフォローしてね"},
 /* FollowIntro          */ {"Can't donate? No worries — a follow on my socials helps a lot too. Thank you so much! \U0001f64c","¿No podés donar? ¡No hay problema! Seguirme en mis redes también ayuda un montón. ¡Muchísimas gracias! \U0001f64c","Vous ne pouvez pas faire de don ? Pas de souci — un abonnement sur mes réseaux aide beaucoup aussi. Merci infiniment ! \U0001f64c","不能捐赠也没关系——在我的社交媒体上关注一下同样帮助很大。非常感谢！\U0001f64c","寄付が難しくても大丈夫！SNSでのフォローもとても助かります。本当にありがとう！\U0001f64c"},
 

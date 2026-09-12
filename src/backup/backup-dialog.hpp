@@ -84,6 +84,8 @@ private:
     void buildTabs();
     void buildSupportBox();
     void retranslateSupportBox();
+    void buildProBox();
+    void retranslateProBox();
     void setControlsEnabled(bool enabled);
     QString formatSize(int64_t bytes);
 
@@ -91,6 +93,8 @@ private:
     QVBoxLayout*  m_mainLayout  = nullptr;   // dueño de la barra de idioma + apoyo + tabs
     QGroupBox*    m_supportBox  = nullptr;   // panel de apoyo, visible en todas las solapas
     QLabel*       m_supportLabel = nullptr;
+    QGroupBox*    m_proBox      = nullptr;   // referencia a EasyBackupandDelay Pro (link)
+    QLabel*       m_proLabel    = nullptr;
     QComboBox*    m_langCombo   = nullptr;   // persiste al reconstruir los tabs
     QTabWidget*   m_tabs         = nullptr;
 
